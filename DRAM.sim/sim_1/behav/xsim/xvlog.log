@@ -1,0 +1,6 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lenovo/OneDrive/Desktop/My_Documents/programming/Verilog/DRAM/DRAM.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module DRAM
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lenovo/OneDrive/Desktop/My_Documents/programming/Verilog/DRAM/DRAM_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module DRAM_tb
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lenovo/Downloads/Vivado/DRAM/DRAM.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

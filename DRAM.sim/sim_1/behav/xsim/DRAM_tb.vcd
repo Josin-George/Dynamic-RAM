@@ -1,0 +1,251 @@
+$date
+   Sat Nov 29 18:53:17 2025
+$end
+
+$version
+  2024.2.1
+  $dumpfile ("DRAM_tb.vcd") 
+$end
+
+$timescale
+  1ps
+$end
+
+$scope module DRAM_tb $end
+$var reg 10 ! MA [9:0] $end
+$var reg 1 " RAS_N $end
+$var reg 1 # CAS_N $end
+$var reg 1 $ LWE_N $end
+$var reg 1 % UWE_N $end
+$var reg 1 & OE_N $end
+$var wire 16 ' DATA [15:0] $end
+$var reg 16 ( data_out [15:0] $end
+$var reg 1 ) data_drive $end
+$scope module uut $end
+$var wire 16 ' DATA [15:0] $end
+$var wire 10 * MA [9:0] $end
+$var wire 1 + RAS_N $end
+$var wire 1 , CAS_N $end
+$var wire 1 - LWE_N $end
+$var wire 1 . UWE_N $end
+$var wire 1 / OE_N $end
+$var reg 10 0 rowadd [9:0] $end
+$var reg 8 1 coladd [7:0] $end
+$var reg 16 2 rd_data [15:0] $end
+$var reg 16 3 temp_reg [15:0] $end
+$var reg 1 4 hidden_ref $end
+$var reg 1 5 last_lwe $end
+$var reg 1 6 last_uwe $end
+$var reg 1 7 cas_bef_ras_ref $end
+$var reg 1 8 end_cas_bef_ras_ref $end
+$var reg 1 9 last_cas $end
+$var reg 1 : read $end
+$var reg 1 ; rmw $end
+$var reg 1 < output_disable_check $end
+$var integer 32 = page_mode [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+
+#0
+$dumpvars
+b0 !
+1"
+1#
+1$
+1%
+1&
+bx '
+b0 (
+0)
+b0 *
+1+
+1,
+1-
+1.
+1/
+bx 0
+bx 1
+bx 2
+bx 3
+04
+x5
+x6
+x7
+x8
+x9
+x:
+x;
+x<
+bx =
+$end
+
+#1000
+19
+
+#5000
+bz '
+
+#20000
+b1010 !
+0"
+b1010 *
+0+
+b1010 0
+
+#30000
+b11001 !
+0#
+0$
+0%
+b1010101111001101 '
+b1010101111001101 (
+1)
+b11001 *
+0,
+0-
+0.
+b11001 1
+
+#31000
+09
+
+#50000
+1#
+1$
+1%
+bz '
+0)
+1,
+1-
+1.
+
+#51000
+19
+
+#60000
+0#
+0&
+0,
+0/
+b1010101111001101 2
+
+#61000
+09
+
+#65000
+b1010101111001101 '
+
+#80000
+1#
+1&
+1,
+1/
+
+#81000
+19
+
+#85000
+bz '
+
+#90000
+0#
+0$
+b11101110 '
+b11101110 (
+1)
+0,
+0-
+b1010101111101110 3
+
+#91000
+09
+
+#110000
+1#
+1$
+bz '
+0)
+1,
+1-
+
+#111000
+19
+
+#120000
+0#
+0&
+0,
+0/
+b1010101111101110 2
+
+#121000
+09
+
+#125000
+b1010101111101110 '
+
+#140000
+1#
+1&
+1,
+1/
+
+#141000
+19
+
+#145000
+bz '
+
+#150000
+0#
+0%
+b1111111100000000 '
+b1111111100000000 (
+1)
+0,
+0.
+b1111111111101110 3
+
+#151000
+09
+
+#170000
+1#
+1%
+bz '
+0)
+1,
+1.
+
+#171000
+19
+
+#180000
+0#
+0&
+0,
+0/
+b1111111111101110 2
+
+#181000
+09
+
+#185000
+b1111111111101110 '
+
+#200000
+1#
+1&
+1,
+1/
+
+#201000
+19
+
+#205000
+bz '
+
+#210000
+1"
+1+

@@ -1,0 +1,27 @@
+Time resolution is 1 ps
+WARNING: File ini_file referenced from process on C:/Users/lenovo/OneDrive/Desktop/My_Documents/programming/Verilog/DRAM/DRAM.v at line 32 cannot be opened for reading. Please ensure that this file is available in the current working directory or parent directory of xsim.dir location specified via -xsimdir switch.
+==== DRAM TEST START ====
+
+--- Row address phase ---
+
+--- Write full word ---
+WRITE: address = 000000101000011001, Data = 1010101111001101
+
+--- Read full word ---
+READ : address = 000000101000011001, Data = 1010101111001101
+READ DATA = abcd
+
+--- Write lower byte only ---
+
+--- Read after lower byte write ---
+READ : address = 000000101000011001, Data = 1010101111101110
+READ DATA = abee
+
+--- Write upper byte only ---
+
+--- Read after upper byte write ---
+READ : address = 000000101000011001, Data = 1111111111101110
+READ DATA = ffee
+
+==== DRAM TEST END ====
+$finish called at time : 230 ns : File "C:/Users/lenovo/OneDrive/Desktop/My_Documents/programming/Verilog/DRAM/DRAM_tb.v" Line 138
